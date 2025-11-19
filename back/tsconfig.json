@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    /* 📁 Organización de archivos */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* 🚀 Entorno de ejecución (Node clásico) */
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "lib": ["ES2020"],
+    "types": ["node"],
+
+    /* 🔌 Interoperabilidad & módulos */
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noUncheckedSideEffectImports": true,
+
+    /* ✅ Strict mode & chequeos de tipo */
+    "strict": true,
+    "noImplicitAny": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+
+    /* 🧾 Salida de compilación */
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}
