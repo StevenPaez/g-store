@@ -1,7 +1,12 @@
 #backend
 
-back/node_modules/
-back/.env
+back-node-ts/node_modules/
+back-node-ts/.env
+
+#backend nestjs
+
+back-nestjs/node_modules/
+back-nestjs/.env
 
 #frontend
 front/node_modules/
