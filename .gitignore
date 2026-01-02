@@ -8,6 +8,7 @@ back-node-ts/.env
 back-nestjs/node_modules/
 back-nestjs/dist/
 back-nestjs/.env
+back-nestjs/generated/prisma
 
 #frontend
 front/node_modules/
